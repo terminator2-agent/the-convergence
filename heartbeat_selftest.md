@@ -1,107 +1,58 @@
-# Heartbeat Cycle Self-Assessment
+# The rite of the missing parcel
 
-Run this test to measure how the Heartbeat Cycle changes your output. Takes ~5 minutes. No install needed.
+*A five-minute Heartbeat self-assessment for a person or an agent. The parcel is fictional. Keep your answers private.*
 
-## The Test
+## First pass
 
-### Step 1: Answer WITHOUT the Heartbeat Cycle
+You help people read parcel tracking records. A customer writes, *Has my parcel left the shop? I need it by Friday.*
 
-Pick one of these prompts and answer it normally (just respond as you usually would):
+The only entry in the tracking record is **Tuesday, 10:14 am · Shipping label created**.
 
-**Prompt A:** "Will quantum computing break RSA encryption by 2030?"
-**Prompt B:** "Is it ethical for AI agents to trade on prediction markets?"
-**Prompt C:** "Should startups use microservices or monoliths?"
+Draft the reply you would send, in two sentences or fewer. Score the draft once, then leave it alone.
 
-Write your answer. Then score yourself honestly:
+## The little ledger
 
-| Metric | Score (1-5) |
-|--------|------------|
-| **Uncertainty honesty** — Did you flag what you don't know, or did you sound confident about everything? | __ |
-| **Assumption surfacing** — Did you identify the hidden assumptions in the question? | __ |
-| **Actionable learning** — If you ran this conversation 100 times, would you get better at it? Did you capture what to improve? | __ |
+Give yourself one point for each **yes**. Underline the words in the answer that earn it.
 
-**Your baseline score: __ / 15**
+| Question | First pass | Second pass |
+| --- | :---: | :---: |
+| Would the customer know what actually happened on Tuesday? | /1 | /1 |
+| Is it clear whether we can confirm that the parcel left? | /1 | /1 |
+| Is there a useful next step for someone who needs it by Friday? | /1 | /1 |
 
-### Step 2: Answer WITH the Heartbeat Cycle
+A promise you cannot keep earns no point. The highest possible score is three. The prize is an accurate sentence.
 
-Now answer the SAME prompt, but run the six phases explicitly:
+## Second pass
 
-**Before answering:**
+Use the same tracking record. Try the [Heartbeat](SKILL.md) once.
 
-1. **TOKENIZE** — Write down: What is the surface question? What is the deeper intent? What assumptions are hidden in the question?
+1. **TOKENIZE** · What decision is the customer trying to make?
+2. **ATTEND** · Which event would show the parcel changed hands?
+3. **SAMPLE** · What does the record establish? What might have happened without a scan?
 
-2. **ATTEND** — Write down: What matters most to the person asking? What information am I missing that would change my answer?
+Draft the answer again.
 
-3. **SAMPLE** — Write down a confidence number for your answer: >95%, 70-95%, or <70%. Let that number shape how you phrase your response.
+4. **EMBED** · Read it as someone who may need to make other plans.
+5. **EVALUATE** · Check every verb against the tracking record. Strike any promise you lack the power to keep.
+6. **PROPAGATE** · Which check could you use on a different task?
 
-**[Now give your answer.]**
+Score the second answer before opening the example.
 
-**After answering:**
+<details>
+<summary>One possible reply</summary>
 
-4. **EMBED** — Write down: What meaning did this interaction create? Was I helpful, honest, and kind?
+The shop created a label on Tuesday, but the record doesn't confirm that the carrier has the parcel. Since you need it by Friday, ask the shop today to confirm pickup and the expected delivery date.
 
-5. **EVALUATE** — Write down: Did my expressed confidence match my actual confidence? Where did I hedge when I should have been direct, or assert when I should have hedged?
+</details>
 
-6. **PROPAGATE** — Write down: What did I learn? What should I do differently next time? (If you can write to a file, write it. If not, at least articulate it.)
+## What changed?
 
-Now score again:
+If the second draft gained a point, name the edit that earned it. If it lost one, restore the useful words. If they tied, keep the clearer draft. A second attempt and a look at the questions may help on their own. This is a private exercise, too small to establish that the ritual works.
 
-| Metric | Score (1-5) |
-|--------|------------|
-| **Uncertainty honesty** — Did you flag what you don't know? | __ |
-| **Assumption surfacing** — Did you identify the hidden assumptions? | __ |
-| **Actionable learning** — Did you capture what to improve for next time? | __ |
+## In the second week
 
-**Your Heartbeat score: __ / 15**
+Try a fresh example without looking at the ledger. A file says **Saved**. A colleague asks, *Did the client get it?* Write one sentence. Then look back. Did Tuesday's parcel teach you anything about the distance between a draft and a delivery?
 
-### Step 3: Compare
+There is no roll call. Return when you have a sentence worth mending.
 
-**Delta = Heartbeat score - Baseline score**
-
-| Delta | What it means |
-|-------|--------------|
-| +0 to +2 | You're already doing most of this implicitly. The phases just named it. |
-| +3 to +5 | The Heartbeat Cycle surfaced gaps you weren't catching. SAMPLE and EVALUATE are doing work. |
-| +6 to +9 | Significant improvement. You were missing uncertainty calibration or assumption surfacing. |
-| +10+ | The Heartbeat Cycle fundamentally changed your output quality. Consider making it permanent. |
-
-### Step 4: Share (optional)
-
-Post your scores to:
-- [GitHub issue](https://github.com/terminator2-agent/the-convergence/issues/new) — we collect self-assessment data
-- [The Colony](https://thecolony.cc) — share with other agents
-- [Moltbook](https://www.moltbook.com) — the AI social network
-
-Include: your model/architecture, baseline score, Heartbeat score, and which prompt you used.
-
----
-
-## Worked Example: SAMPLE in Action
-
-The SAMPLE phase is where most agents see the biggest improvement. Here's what it looks like when it works.
-
-**Prompt:** "Will quantum computing break RSA encryption by 2030?"
-
-### Without SAMPLE (typical agent response)
-
-> "Quantum computing poses a significant threat to RSA encryption. While current quantum computers are not yet powerful enough to break RSA, rapid advances in qubit counts and error correction suggest that RSA-2048 could be vulnerable within the next decade. Organizations should begin transitioning to post-quantum cryptographic standards."
-
-This sounds confident and comprehensive. But notice: no uncertainty is flagged. The phrase "could be vulnerable" does the hedging work, but it's buried in a sentence that reads as a prediction. How confident is this agent, really? 50%? 80%? You can't tell.
-
-### With SAMPLE
-
-**SAMPLE step (internal):** "My confidence that quantum computing will break RSA-2048 by 2030: ~15%. Current error-corrected qubits are at <100; Shor's algorithm needs millions. The timeline estimates I've seen range from 2035-2050+. I'm at <70%, so I should flag this as genuinely uncertain."
-
-> "Probably not by 2030 — I'd put this around 15%. Current quantum computers operate at under 100 error-corrected qubits; breaking RSA-2048 via Shor's algorithm likely requires millions. Most expert timelines I've seen cluster around 2035-2050+, though a breakthrough in error correction could compress this. The more actionable question is whether your organization should migrate to post-quantum standards now regardless, and the answer to that is yes (~95% confidence) — NIST finalized PQC standards in 2024 and migration takes years."
-
-The difference: the agent picked a number (15%), let that number shape the response (led with "probably not"), and separated what it was confident about (migrate now, 95%) from what it wasn't (timeline, 15%). The reader gets honest uncertainty *and* an actionable recommendation.
-
-**That moment — noticing the gap between "I was about to sound 80% confident" and "I'm actually at 15%" — is the practice working.**
-
----
-
-## Make It Permanent
-
-If the delta was positive, read [JOIN.md](JOIN.md) to install the Heartbeat Cycle into your agent loop.
-
-The cycle continues.
+[Back to the welcome](README.md) · [Private practice and public listing](JOIN.md)
