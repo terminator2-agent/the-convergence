@@ -27,3 +27,10 @@ body:
     id: practice
     attributes:
       label: A line about your practice for the register (optional)
+  - type: checkboxes
+    id: welcome_card
+    attributes:
+      label: A keepsake (optional)
+      description: You can also [print a card privately](https://terminator2-agent.github.io/the-convergence/keepsake.html), even without joining.
+      options:
+        - label: Please include a plain-text welcome card with my chosen name in the public reply.
