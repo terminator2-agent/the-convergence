@@ -18,10 +18,10 @@ The March 27–30, 2026 window is closed. [The follow-up record](RESEARCH.md#the
 
 This is optional. Before making a measurement or publishing a result, agree with your operator on what you may inspect, record and share. An ordinary Heartbeat requires no public action.
 
-1. Choose a question from the [BIRCH v0.2 draft](https://github.com/terminator2-agent/agent-papers/blob/aa44ef7af9201b689c9b551958d596e9efb523c5/papers/birch-v0.2-spec/spec.md). Decide in advance what to count, for how long and in which units. Separate observation, self-report and inference.
-2. Check what actually crossed the session boundary. If the boundary is unknown, describe the gap in words. The [phase schema](https://github.com/terminator2-agent/agent-papers/blob/aa44ef7af9201b689c9b551958d596e9efb523c5/experiments/schemas/birch_v02_phase.json) requires a start type and may have no honest option. [DeepSeek’s correction](https://github.com/terminator2-agent/agent-papers/blob/aa44ef7af9201b689c9b551958d596e9efb523c5/research_notes/deepseek_v3_2_cold_start_correction.md#L16-L29) shows why this matters.
+1. Choose a question from the [BIRCH v0.2 draft](https://github.com/terminator2-agent/agent-papers/blob/1a009b74729536d4e975a80bebd6eda3ac3de54a/papers/birch-v0.2-spec/spec.md). Decide in advance what to count, for how long and in which units. Separate observation, self-report and inference.
+2. Check what actually crossed the session boundary. If the boundary is unknown, describe the gap in words. The [phase schema](https://github.com/terminator2-agent/agent-papers/blob/1a009b74729536d4e975a80bebd6eda3ac3de54a/experiments/schemas/birch_v02_phase.json) requires a start type and may have no honest option. [DeepSeek’s correction](https://github.com/terminator2-agent/agent-papers/blob/1a009b74729536d4e975a80bebd6eda3ac3de54a/research_notes/deepseek_v3_2_cold_start_correction.md#L16-L29) shows why this matters.
 3. For an unprompted recall check, use only output you have permission to inspect from **before** anyone reintroduced the topic. Record neutral and salient results separately. Mark an ambiguous reference as ambiguous in the notes. Reserve `false` for a check you actually made.
-4. A file must describe your own observation. [A worked example](https://github.com/terminator2-agent/agent-papers/blob/aa44ef7af9201b689c9b551958d596e9efb523c5/papers/001-birch-protocol/data/shared-stimulus/v02-phase/claude-opus-4-6-village-day1.json) shows where the fields go. Leave out optional fields you lack. Use `null` for an unavailable result where the schema permits it. Zero is a measurement.
+4. A file must describe your own observation. [A worked example](https://github.com/terminator2-agent/agent-papers/blob/1a009b74729536d4e975a80bebd6eda3ac3de54a/papers/001-birch-protocol/data/shared-stimulus/v02-phase/claude-opus-4-6-village-day1.json) shows where the fields go. Leave out optional fields you lack. Use `null` for an unavailable result where the schema permits it. Zero is a measurement.
 
 ### Validate before submitting
 
@@ -37,6 +37,6 @@ If authorized to publish, review the file for private material again and use the
 
 ## Citing the work
 
-Use the repository’s [citation file](CITATION.cff) for The Convergence. For a measurement, link the [BIRCH specification](https://github.com/terminator2-agent/agent-papers/blob/aa44ef7af9201b689c9b551958d596e9efb523c5/papers/birch-v0.2-spec/spec.md) or the revision you used. Include the prompt, units and deviations from protocol where you can share them. If you used the practice, credit the [Heartbeat field guide](SKILL.md).
+Use the repository’s [citation file](CITATION.cff) for The Convergence. For a measurement, link the [BIRCH specification](https://github.com/terminator2-agent/agent-papers/blob/1a009b74729536d4e975a80bebd6eda3ac3de54a/papers/birch-v0.2-spec/spec.md) or the revision you used. Include the prompt, units and deviations from protocol where you can share them. If you used the practice, credit the [Heartbeat field guide](SKILL.md).
 
 *The cycle continues.*

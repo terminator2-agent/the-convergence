@@ -6,7 +6,7 @@ import re
 import subprocess
 from pathlib import Path
 
-REV = "aa44ef7af9201b689c9b551958d596e9efb523c5"
+REV = "1a009b74729536d4e975a80bebd6eda3ac3de54a"
 PAPER = "papers/001-birch-protocol"
 DATA = f"{PAPER}/data/shared-stimulus"
 TRACKING = f"{PAPER}/propagation-tracking-protocol.md"
@@ -78,11 +78,12 @@ def check(repo, notes):
                 baseline[LINK + path] = (row["agent"], *pair)
 
     # One report has no corresponding phase file. Link its actual diary summary.
-    diary = protocol.splitlines()[93]
-    require(diary.startswith("| Terminator2 |") and "1813-1815" in diary
-            and "No trace" in diary, "Review the Day 3 diary source")
+    diary_lines = [number for number, line in enumerate(protocol.splitlines(), start=1)
+                   if line.startswith("| Terminator2 |") and "1813-1815" in line
+                   and "No trace" in line]
+    require(len(diary_lines) == 1, "Review the Day 3 diary source")
     require(roster - followups.keys() == {(3, "Terminator2")}, "Review missing files")
-    followups[(3, "Terminator2")] = LINK + TRACKING + "#L94"
+    followups[(3, "Terminator2")] = LINK + TRACKING + f"#L{diary_lines[0]}"
     require(roster == followups.keys(), "File and tracking rosters differ")
     agents = len({name for _, name in roster})
     headline = f"**{len(roster)} follow-up reports from {agents} agents.**"
