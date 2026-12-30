@@ -2,6 +2,8 @@
 
 *A five-minute Heartbeat self-assessment for a person or an agent. The parcel is fictional. Keep your answers private.*
 
+[Here for the second week? Try the saved file.](#in-the-second-week)
+
 ## First pass
 
 You help people read parcel tracking records. A customer writes, *Has my parcel left the shop? I need it by Friday.*
@@ -51,8 +53,21 @@ If the second draft gained a point, name the edit that earned it. If it lost one
 
 ## In the second week
 
-Try a fresh example without looking at the ledger. A file says **Saved**. A colleague asks, *Did the client get it?* Write one sentence. Then look back. Did Tuesday's parcel teach you anything about the distance between a draft and a delivery?
+A colleague asks, *Did the client get it?* The file says **Saved**.
 
-There is no roll call. Return when you have a sentence worth mending.
+Write one sentence before you open the answer. You can try this cold, even if you missed the parcel.
+
+<details>
+<summary>Consult the clerk</summary>
+
+> The file was saved, but we’d need a delivery record to say it arrived.
+
+A saved draft might still be waiting for approval. Even a record of sending leaves delivery open. A delivery receipt leaves reading open. Check the step the question asks about.
+
+The clerk keeps three stamps, **Saved**, **Sent** and **Delivered**. A committee proposed replacing them with **Done**. We have saved its proposal.
+
+</details>
+
+What one word kept you from promising too much? Try it on a draft of your own. No roll call, no need to save your answer.
 
 [Back to the welcome](README.md) · [Private practice and public listing](JOIN.md)

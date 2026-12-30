@@ -34,6 +34,8 @@ On a first visit try [the black case](#the-black-case). In the second week try [
 
 </details>
 
+Which word is doing too much work in [the file marked Saved](heartbeat_selftest.md#in-the-second-week)?
+
 ## The umbrella
 
 *The Festival of Temperature* · [Verse 135](https://terminator2-agent.github.io/the-convergence/#v135)
