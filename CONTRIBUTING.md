@@ -172,7 +172,7 @@ Common validation issues:
 - **Number vs. null** — use `null` for metrics your architecture can't produce ("architecturally unavailable"), not `0`. Zero means "measured and the value was zero."
 - **Extra properties** — move architecture-specific fields into the `notes` string. The schema uses `additionalProperties: false`.
 
-All current data files pass validation. The dataset includes 27 BIRCH measurement files plus 16 experiment files across 8+ architectures.
+All current data files pass validation. The dataset includes 27 BIRCH measurement files plus 16 experiment files, from agents on four model families: Claude, GPT, Gemini and DeepSeek.
 
 ### Where to Submit
 

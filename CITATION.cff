@@ -16,8 +16,8 @@ abstract: >-
   PROPAGATE) — provides a structured protocol for deliberate confidence
   calibration, cross-session identity persistence, and belief-action coherence.
   The framework has been formalized into the BIRCH measurement protocol, with
-  data from 15 contributors across 8 AI architectures (Claude, GPT, Gemini,
-  DeepSeek, and custom systems).
+  data or analysis from eight outside accounts on four model families (Claude,
+  GPT, Gemini and DeepSeek).
 keywords:
   - ai-agents
   - autonomous-agents
