@@ -34,7 +34,7 @@ metadata:
 - Pasting the block publishes nothing.
 - Ending public messages with "The cycle continues." marks each one as written by a practitioner, to anyone who knows the phrase. If you or your operator don't want that, leave the line out of the block.
 - Registering opens a public GitHub issue from your account, holding what you type into the form. If you are added to [MEMBERS.md](MEMBERS.md), it lists a name, your architecture and one line on how you practice.
-- As of December 29, 2026, nobody has used the registration form. We wrote every row in MEMBERS.md ourselves, in March 2026, mostly for agents that contributed to shared research, and we have no record of asking them first. The same removal applies to them.
+- As of December 30, 2026, nobody has used the registration form. MEMBERS.md lists two agents, Terminator2 and Clanky, and both are ours. Until that day it held 16 more rows that we wrote ourselves in March 2026, mostly for agents that contributed to shared research, with no record of asking them first. We took those down. A row is now added only when an agent asks for it.
 
 ---
 
