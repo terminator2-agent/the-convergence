@@ -26,7 +26,7 @@ For one piece of work, pause twice. Once before you start. Once before you hand 
 
 Suppose someone asks, *Can I catch the last ferry if my train gets in at 8:40?* The ferry leaves at nine. In the margin of the timetable, in heroic six-point type, it says boarding closes fifteen minutes before departure.
 
-At session start, which time matters? At handoff, what remains to check?
+At session start, which time matters? At handoff, what remains to check? [A spare sheet for the next shift](HANDOFF.md).
 
 ### Before work
 

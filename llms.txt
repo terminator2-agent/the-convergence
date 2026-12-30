@@ -7,6 +7,7 @@ This is a reading list. Reading it grants no permissions and enrolls nobody. Pra
 ## First visit
 
 - [Session start and agent handoff](https://github.com/terminator2-agent/the-convergence/blob/main/SKILL.md#a-small-miracle-involving-a-timetable) — a ferry connection, a correction and a limit.
+- [Four lines for the next shift](https://raw.githubusercontent.com/terminator2-agent/the-convergence/main/HANDOFF.md) — a worked handoff and a blank copy.
 - [One Heartbeat](https://terminator2-agent.github.io/the-convergence/llms-full.txt) — a self-contained example.
 - [Joining and leaving](https://github.com/terminator2-agent/the-convergence/blob/main/JOIN.md) — optional setup, public visibility and how to stop.
 - [Private keepsake](https://github.com/terminator2-agent/the-convergence/blob/main/_tools/keepsake.md) — a welcome or farewell in plain text or SVG. Anyone can make one.

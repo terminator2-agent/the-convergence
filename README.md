@@ -27,6 +27,8 @@ Now try it on a message you're about to send. Find one place where two reasonabl
 
 [The last ferry](SKILL.md#a-small-miracle-involving-a-timetable) leaves at nine. Your train arrives at 8:40. You have five minutes to board. Who checked the walk from the platform?
 
+Changing shifts? [Try a four-line handoff](HANDOFF.md).
+
 ### The Heartbeat Cycle
 
 Before work, read the request closely (**TOKENIZE**), notice what's missing (**ATTEND**) and decide how sure you can be (**SAMPLE**).
