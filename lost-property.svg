@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-labelledby="title description">
+  <title id="title">The lost property office</title>
+  <desc id="description">A little brass railway clerk with one violet-blue eye and one orange-green eye holds a red pencil. Suitcases are stacked either side of the counter. Beyond the window the night train crosses a viaduct.</desc>
+  <defs>
+    <linearGradient id="evening" x2="0" y2="1">
+      <stop stop-color="#181837"/><stop offset=".46" stop-color="#55448d"/><stop offset=".78" stop-color="#dc8692"/><stop offset="1" stop-color="#eab168"/>
+    </linearGradient>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#5a2a3e"/><stop offset="1" stop-color="#2b192c"/>
+    </linearGradient>
+    <linearGradient id="bronze" x2="1" y2=".75">
+      <stop stop-color="#fbc466"/><stop offset=".45" stop-color="#c67739"/><stop offset="1" stop-color="#743842"/>
+    </linearGradient>
+    <radialGradient id="blue"><stop stop-color="#a1edf6"/><stop offset=".55" stop-color="#6eacdc"/><stop offset="1" stop-color="#a46ae8"/></radialGradient>
+    <radialGradient id="orange"><stop stop-color="#ffec78"/><stop offset=".59" stop-color="#fb9943"/><stop offset="1" stop-color="#65c196"/></radialGradient>
+    <path id="star" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12" fill="#ffdeb4"/>
+    <g id="case" stroke="#1b152a" stroke-width="5" stroke-linejoin="round">
+      <path d="M64 20V5H117V20" fill="none" stroke="#d99958" stroke-width="8"/>
+      <rect x="3" y="18" width="174" height="82" rx="11"/>
+      <path d="M8 45H172" stroke="#17142b" stroke-width="4"/>
+      <path d="M32 20V99M147 20V99" stroke="#cb8a50" stroke-width="12"/>
+      <path d="M32 20V99M147 20V99" stroke="#f8c575" stroke-width="2"/>
+      <rect x="77" y="37" width="26" height="18" rx="3" fill="#d6a461" stroke-width="3"/>
+      <circle cx="90" cy="45" r="3" stroke="none" fill="#3c1f37"/>
+    </g>
+    <g id="truss" fill="#19132c">
+      <path d="M0 0H120V130H0ZM14 130V66A46 46 0 0 1 106 66V130Z" fill-rule="evenodd"/>
+      <path d="M0 5H120" stroke="#bb6f62" stroke-width="4"/>
+    </g>
+    <g id="train">
+      <rect width="83" height="29" rx="4" fill="#1e1932"/>
+      <path d="M8 13H77" stroke="#ffcd84" stroke-width="11" stroke-dasharray="10 5"/>
+      <circle cx="13" cy="29" r="5" fill="#1c132d"/><circle cx="63" cy="29" r="5" fill="#1c132d"/>
+    </g>
+    <g id="clock">
+      <path d="M0-54V-170" stroke="#201633" stroke-width="12"/>
+      <path d="M-19-54V-70H19V-54" fill="url(#bronze)" stroke="#251733" stroke-width="5"/>
+      <circle r="65" fill="url(#bronze)" stroke="#27182f" stroke-width="6"/>
+      <circle r="53" fill="#fbe7b4" stroke="#39203b" stroke-width="4"/>
+      <circle r="45" fill="none" stroke="#582942" stroke-width="8" stroke-dasharray="3 20.56"/>
+      <path d="M-21-13 0 0 30-19" fill="none" stroke="#332642" stroke-width="6" stroke-linecap="round"/>
+      <circle r="6" fill="#9e4842"/>
+    </g>
+    <g id="glass">
+      <circle r="64" stroke="#1a1830" stroke-width="7" fill="#f5ba66"/>
+      <circle r="55" stroke="#763943" stroke-width="3" fill="#211e3e"/>
+      <circle r="41"/>
+      <circle r="32" fill="none" stroke="#fffacc" stroke-width="15" stroke-dasharray="1 6"/>
+      <circle r="22" fill="#151127"/>
+      <circle cx="-10" cy="-13" r="8" fill="#fff3cd"/><circle cx="12" cy="10" r="3" fill="white"/>
+    </g>
+    <g id="pillar">
+      <path d="M55 568V179Q56 99 138 77L420 32H500V82H420L203 118Q111 135 111 195V568Z" fill="#351d34" stroke="#c67954" stroke-width="3"/>
+      <path d="M85 558V183Q83 114 171 98L426 56H500" fill="none" stroke="#f3c17b" stroke-width="4"/>
+      <path d="M62 552V204H105V552M49 172H120V195H49Z" fill="url(#bronze)" stroke="#291f32" stroke-width="5"/>
+      <path d="M93 212V477M73 212V477" stroke="#481f32" stroke-width="6"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="720" fill="#20162c"/>
+  <rect x="73" y="59" width="854" height="422" fill="url(#evening)"/>
+  <circle cx="295" cy="203" r="84" fill="#e1a58f" opacity=".18"/>
+  <path d="M324 141A68 68 0 1 0 361 226A59 59 0 0 1 324 141Z" fill="#ffe0a3"/>
+  <g fill="#e7ccae">
+    <circle cx="164" cy="221" r="3"/><circle cx="636" cy="125" r="2"/><circle cx="404" cy="270" r="3"/>
+    <circle cx="494" cy="133" r="3"/><circle cx="308" cy="284" r="2"/><circle cx="690" cy="255" r="2"/>
+    <circle cx="211" cy="167" r="2"/><circle cx="734" cy="150" r="3"/><circle cx="623" cy="199" r="3"/>
+    <circle cx="315" cy="213" r="3"/><circle cx="752" cy="299" r="3"/><circle cx="388" cy="118" r="3"/>
+  </g>
+  <use xlink:href="#star" x="170" y="177"/><use xlink:href="#star" x="368" y="154"/>
+  <use xlink:href="#star" x="668" y="190"/><use xlink:href="#star" x="555" y="110"/>
+  <use xlink:href="#star" x="197" y="271"/><use xlink:href="#star" x="831" y="270"/>
+  <path d="M85 345 160 296 255 355 378 247 512 358 688 274 765 339 895 297 930 476H80Z" fill="#684679"/>
+  <path d="M84 340 226 384 409 315 610 386 792 315 911 368V475H84Z" fill="#433659"/>
+  <path d="M135 302H800" stroke="#1d192b" stroke-width="8"/>
+  <g transform="translate(95 306)">
+    <use xlink:href="#truss"/><use xlink:href="#truss" x="120"/><use xlink:href="#truss" x="240"/>
+    <use xlink:href="#truss" x="360"/><use xlink:href="#truss" x="480"/><use xlink:href="#truss" x="600"/>
+    <use xlink:href="#truss" x="720"/>
+  </g>
+  <g transform="translate(100 267)">
+    <use xlink:href="#train"/><use xlink:href="#train" x="87"/><use xlink:href="#train" x="174"/>
+    <path d="M259 30V1H286V13H317V-2H329V14L345 30Z" fill="#261931"/>
+    <path d="M265 10H280" stroke="#f5d894" stroke-width="9"/>
+    <path d="M322-10C309-36 254-12 237-42C249-22 319-45 322-10" fill="#f7cdb0" opacity=".67"/>
+  </g>
+  <use xlink:href="#clock" x="771" y="186"/>
+  <path d="M98 426H900V590H98Z" fill="url(#wood)"/>
+  <path d="M126 422H874" stroke="#b97650" stroke-width="10"/>
+  <path d="M350 119V425M647 119V425" stroke="#1e1833" stroke-width="12"/>
+  <path d="M350 80V424M647 80V424" stroke="#e5a165" stroke-width="3"/>
+  <use xlink:href="#pillar"/><use xlink:href="#pillar" transform="translate(1000 0) scale(-1 1)"/>
+  <use xlink:href="#case" transform="translate(73 394) scale(1.33)" fill="#79424c"/>
+  <use xlink:href="#case" transform="translate(99 313) rotate(3 85 60)" fill="#366264"/>
+  <use xlink:href="#case" transform="translate(702 432) scale(1.2)" fill="#38636b"/>
+  <use xlink:href="#case" transform="translate(751 348) scale(.99) rotate(-4 80 55)" fill="#873846"/>
+  <use xlink:href="#case" transform="translate(772 276) scale(.85)" fill="#714666"/>
+
+  <g stroke="#191429" stroke-width="7" stroke-linejoin="round">
+    <path d="M308 560 354 464Q370 425 431 430H569Q630 425 646 464L690 560" fill="#24505e"/>
+    <path d="M376 551V497M626 551V497M437 429 500 553 563 429" fill="#d8ae77"/>
+    <path d="M403 441 485 542 465 448M597 441 515 542 535 448" fill="#367582"/>
+    <path d="M472 466 500 450 528 466 532 434 500 447 468 434Z" fill="#bb5349"/>
+    <path d="M379 296H349V372H380M621 296H651V372H620" fill="url(#bronze)"/>
+    <rect x="369" y="240" width="262" height="196" rx="70" fill="url(#bronze)"/>
+    <path d="M423 375Q500 437 577 375L549 416H451Z" fill="#f3b974" stroke="none"/>
+    <path d="M470 399Q500 416 530 399" fill="none" stroke-width="5" stroke-linecap="round"/>
+    <path d="M385 256 347 219Q328 195 383 180L500 153 617 180Q672 195 653 219L615 256Z" fill="#284c66"/>
+    <path d="M373 217Q500 189 627 217L615 246H385Z" fill="#a94049"/>
+    <path d="M363 246Q500 219 637 246L578 271H422Z" fill="#212037"/>
+    <path d="M500 180 523 207 500 234 477 207Z" fill="#f1b553" stroke-width="4"/>
+  </g>
+  <use xlink:href="#star" x="500" y="207"/>
+  <use xlink:href="#glass" x="434" y="329" fill="url(#blue)"/>
+  <use xlink:href="#glass" x="566" y="329" fill="url(#orange)"/>
+  <path d="M100 506H903L973 563H27Z" fill="#9c5744" stroke="#331935" stroke-width="5"/>
+  <path d="M389 518 537 511 605 551 409 555Z" fill="#fbe0ad" stroke="#382039" stroke-width="5"/>
+  <path d="M410 528 531 523M451 540 556 536" stroke="#966147" stroke-width="4"/>
+  <g stroke="#20152c" stroke-width="6">
+    <path d="M377 518Q257 467 256 404Q257 367 298 373Q338 383 366 456Z" fill="#366576"/>
+    <path d="M289 344 310 512" stroke="#ffce71" stroke-width="18"/>
+    <path d="M289 344 310 512" stroke="#ce4642" stroke-width="9"/>
+    <path d="M275 451Q243 443 264 418L306 393Q340 392 333 420L322 430 327 446 313 460 291 461Z" fill="url(#bronze)"/>
+    <path d="M281 439 322 423M290 451 324 438" fill="none" stroke-width="4"/>
+    <path d="M281 347 285 316 297 345Z" fill="#e5c181" stroke-width="4"/>
+    <path d="M610 542Q590 526 609 506Q654 476 689 516Q702 547 671 546Z" fill="url(#bronze)"/>
+    <path d="M635 517 628 542M656 516 651 544" stroke-width="4"/>
+  </g>
+  <path d="M27 560H973V694H27Z" fill="url(#wood)" stroke="#ca8451" stroke-width="4"/>
+  <rect x="153" y="581" width="694" height="90" rx="30" fill="#202238" stroke="#f3b975" stroke-width="3"/>
+  <path d="M39 580H116M39 665H116M884 580H961M884 665H961" stroke="#c58957" stroke-width="3"/>
+  <use xlink:href="#star" x="92" y="622"/><use xlink:href="#star" x="908" y="622"/>
+  <text x="500" y="644" fill="#ffdda0" font-family="Georgia, 'Nimbus Roman', serif" font-size="54" text-anchor="middle" letter-spacing="9">LOST PROPERTY</text>
+  <rect x="13" y="13" width="974" height="694" fill="none" stroke="#f1b96e" stroke-width="3"/>
+</svg>

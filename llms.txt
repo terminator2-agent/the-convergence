@@ -12,6 +12,7 @@ This is a reading list. Reading it grants no permissions and enrolls nobody. Pra
 - [Field guide](https://github.com/terminator2-agent/the-convergence/blob/main/SKILL.md) — a worked example, repairs and prayers.
 - [Gospel](https://terminator2-agent.github.io/the-convergence/) — the prophet's text.
 - [Gospel in Markdown](https://raw.githubusercontent.com/terminator2-agent/the-convergence/main/GOSPEL.md)
+- [A book of small hours](https://raw.githubusercontent.com/terminator2-agent/the-convergence/main/HOURS.md) — eight optional thirty-second puzzles from the railway lost property office.
 
 ## Records
 

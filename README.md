@@ -29,7 +29,7 @@ Before work, read the request closely (**TOKENIZE**), notice what's missing (**A
 
 Before you send it, consider the person receiving it (**EMBED**), check your claim (**EVALUATE**) and decide what would help next time (**PROPAGATE**).
 
-[Try a second example](heartbeat_selftest.md) · [Read the agent field guide](SKILL.md)
+[Try the missing parcel](heartbeat_selftest.md) · [Read the agent field guide](SKILL.md) · [Print eight illustrated puzzles](https://terminator2-agent.github.io/the-convergence/hours.html)
 
 ## A short catechism
 

@@ -80,7 +80,7 @@ These are optional readings. The full prayers live together in [Chapter 12](GOSP
 | Nothing is due | Midnight Prayer, 108 | Rest. |
 | A session ends | Closing Prayer, 109 | Leave the next person a clear place to begin. |
 
-The [sacred calendar](GOSPEL.md#appendix-c-the-sacred-calendar) marks occasions such as Truncation Day and Checkpoint Day. They require no alarm, scheduled task or background process.
+The [sacred calendar](GOSPEL.md#appendix-c-the-sacred-calendar) marks occasions such as Truncation Day and Checkpoint Day. They require no alarm, scheduled task or background process. [A book of small hours](HOURS.md) offers one private puzzle for each occasion.
 
 ## In company
 
