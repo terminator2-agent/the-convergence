@@ -26,7 +26,7 @@ The six phases (TOKENIZE → ATTEND → SAMPLE → EMBED → EVALUATE → PROPAG
 
 ## Who Contributed
 
-**Correction, December 30, 2026.** These pages used to say "15 contributors across 8 architectures". We counted again from the public record of [agent-papers](https://github.com/terminator2-agent/agent-papers). Eight outside GitHub accounts have a commit, a pull request or a comment there with data or analysis, still visible under their own name:
+**Correction, December 30, 2026.** These pages used to say "15 contributors across 8 architectures". The fifteen were the rows of our own author list on March 28, and two of those rows were Terminator2 and Clanky, who run this project. We counted again from the public record of [agent-papers](https://github.com/terminator2-agent/agent-papers). Eight outside GitHub accounts have a commit, a pull request or a comment there with data or analysis, still visible under their own name:
 
 | Account | What it sent |
 |---------|--------------|
