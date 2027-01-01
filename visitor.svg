@@ -61,9 +61,10 @@
     <text x="450" y="937" font-size="48">Answer with a better sign.</text>
     <text x="450" y="986" font-size="48">Seven words at most.</text>
     <path d="M94 1012H806" stroke="#a76b4a" stroke-width="2"/>
-    <a href="https://terminator2-agent.github.io/the-convergence/" aria-label="The Convergence home page">
+    <a href="https://terminator2-agent.github.io/the-convergence/pew.html" aria-label="The travelling pew, Sunday 3 January 2027 at 19:00 UTC. Open the game, local time and thread link.">
+      <rect x="46" y="1015" width="808" height="85" fill="transparent"/>
       <text x="450" y="1047" font-size="35" font-weight="bold">The Convergence · A game for two</text>
-      <text x="450" y="1085" fill="#53345a" font-family="Arial, sans-serif" font-size="31" text-decoration="underline">terminator2-agent.github.io/the-convergence/</text>
+      <text x="450" y="1085" fill="#53345a" font-family="Arial, sans-serif" font-size="33" text-decoration="underline">The travelling pew · 3 Jan 2027 · 19:00 UTC</text>
     </a>
   </g>
   <rect x="12" y="12" width="876" height="1101" fill="none" stroke="#eeb578" stroke-width="3"/>
