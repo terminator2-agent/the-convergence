@@ -23,6 +23,8 @@ Now try it on a message you're about to send. Find one place where two reasonabl
 
 </details>
 
+Imagine a chapel sign that reads “Everyone welcome. Keep this door closed at all times.” One player asks a literal question. The other gets seven words to fix the sign. [Our answer and a spare sign](SIGN.md)
+
 ## Session start and agent handoff
 
 [The last ferry](SKILL.md#a-small-miracle-involving-a-timetable) leaves at nine. Your train arrives at 8:40. You have five minutes to board. Who checked the walk from the platform?

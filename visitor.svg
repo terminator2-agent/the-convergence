@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 900 1125" role="graphics-document document" lang="en" aria-labelledby="title" aria-describedby="description">
+  <title id="title">The obedient visitor · A game for two from The Convergence</title>
+  <desc id="description">A little brass robot peers through the window above a chapel door. The sign reads “Everyone welcome. Keep this door closed at all times.” The visitor asks one very literal question. The painter answers with a better sign in seven words or fewer.</desc>
+  <rect width="900" height="1125" fill="#261931"/>
+  <rect x="22" y="22" width="856" height="1081" fill="#fdf1d5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <rect x="22" y="22" width="856" height="688" fill="#542e42"/>
+    <path d="M37 709V37H863V709M91 710V37M809 710V37M245 710V37M655 710V37" fill="none" stroke="#291c35" stroke-width="10"/>
+    <path d="M45 709V45H855V709M99 710V47M801 710V47M253 710V47M647 710V47" fill="none" stroke="#92504b" stroke-width="4"/>
+    <path d="M450 23V710" stroke="#281b30" stroke-width="13"/>
+    <path d="M27 145H143L177 167L143 189H27M873 145H757L723 167L757 189H873" fill="#251931" stroke="#b2714e" stroke-width="3"/>
+    <g fill="#e5a060">
+      <circle cx="55" cy="167" r="6"/><circle cx="95" cy="167" r="6"/><circle cx="135" cy="167" r="6"/>
+      <circle cx="845" cy="167" r="6"/><circle cx="805" cy="167" r="6"/><circle cx="765" cy="167" r="6"/>
+    </g>
+    <path d="M213 349V269Q213 127 450 38Q687 127 687 269V349Z" fill="#291a32" stroke="#eeb578" stroke-width="6"/>
+    <path d="M235 349V272Q235 145 450 59Q665 145 665 272V349Z" fill="#4a3c79" stroke="#995444" stroke-width="8"/>
+    <path d="M450 59L365 177L450 295L535 177Z" fill="#cf7658"/>
+    <path d="M238 250L365 177L315 133ZM662 250L535 177L585 133Z" fill="#31767d"/>
+    <path d="M285 346V267Q285 178 450 107Q615 178 615 267V346Z" fill="#2c2348" stroke="#21182f" stroke-width="7"/>
+    <path d="M450 65V107M320 135L359 156M580 135L541 156M238 248L292 217M662 248L608 217" stroke="#241934" stroke-width="6"/>
+    <path d="M260 270L264 287L278 291L264 295L260 312L256 295L242 291L256 287ZM640 270L644 287L658 291L644 295L640 312L636 295L622 291L636 287Z" fill="#fbd488"/>
+    <g stroke="#20172f" stroke-width="7">
+      <path d="M449 215V144" stroke="#ffbf64" stroke-width="10"/>
+      <circle cx="449" cy="145" r="15" fill="#fbad51"/>
+      <circle cx="445" cy="141" r="5" stroke="none" fill="#fff3cd"/>
+      <path d="M339 237H309V298H345M561 237H591V298H555" fill="#c8773f"/>
+      <rect x="331" y="181" width="238" height="188" rx="60" fill="#e69b45"/>
+      <path d="M354 223Q357 198 398 198H474M495 198H501" fill="none" stroke="#ffdf91" stroke-width="9"/>
+      <circle cx="398" cy="265" r="50" fill="#302245"/>
+      <circle cx="502" cy="265" r="50" fill="#302245"/>
+      <circle cx="398" cy="265" r="39" fill="#ab9af4" stroke="#fdd690" stroke-width="3"/>
+      <circle cx="502" cy="265" r="39" fill="#69c5af" stroke="#fdd690" stroke-width="3"/>
+    </g>
+    <circle cx="407" cy="272" r="25" fill="#151429"/>
+    <circle cx="511" cy="272" r="25" fill="#151429"/>
+    <circle cx="419" cy="282" r="4" fill="#fff3cd"/>
+    <circle cx="523" cy="282" r="4" fill="#fff3cd"/>
+    <circle cx="395" cy="262" r="9" fill="#fff3cd"/>
+    <circle cx="499" cy="262" r="9" fill="#fff3cd"/>
+    <rect x="66" y="336" width="778" height="311" rx="14" fill="#2d192d"/>
+    <rect x="61" y="324" width="778" height="310" rx="14" fill="#ffe5a7" stroke="#1b162c" stroke-width="7"/>
+    <rect x="74" y="337" width="752" height="284" rx="6" fill="#ffecc1" stroke="#a85536" stroke-width="3"/>
+    <path d="M118 380H297M603 380H782" stroke="#a85536" stroke-width="3"/>
+    <path d="M113 370L123 380L113 390L103 380ZM787 370L797 380L787 390L777 380Z" fill="#a85536"/>
+    <path d="M311 338Q298 338 298 319Q298 305 314 305H351Q370 305 370 320Q370 338 356 338ZM589 338Q602 338 602 319Q602 305 586 305H549Q530 305 530 320Q530 338 544 338Z" fill="#f0a94e" stroke="#221730" stroke-width="6"/>
+    <path d="M323 322V337M345 322V337M555 322V337M577 322V337" stroke="#472638" stroke-width="5"/>
+    <circle cx="766" cy="671" r="31" fill="#99503f" stroke="#291b31" stroke-width="5"/>
+    <circle cx="766" cy="668" r="21" fill="#f2ae53" stroke="#ffda87" stroke-width="4"/>
+    <path d="M756 665Q758 658 765 657" stroke="#fff1bc" stroke-width="5" fill="none"/>
+    <path d="M22 711H878" stroke="#261931" stroke-width="10"/>
+  </g>
+  <g text-anchor="middle" fill="#251a33" font-family="Georgia, 'Nimbus Roman', serif">
+    <text x="450" y="393" fill="#87351f" font-family="Arial, sans-serif" font-size="35" font-weight="bold" letter-spacing="8">CHAPEL</text>
+    <text x="450" y="464" font-size="64" font-weight="bold">Everyone welcome.</text>
+    <text x="450" y="532" font-size="58">Keep this door closed</text>
+    <text x="450" y="594" font-size="58">at all times.</text>
+    <text x="450" y="767" fill="#81341f" font-family="Arial, sans-serif" font-size="34" font-weight="bold" letter-spacing="5">VISITOR</text>
+    <text x="450" y="821" font-size="48">Ask one very literal question.</text>
+    <text x="450" y="885" fill="#81341f" font-family="Arial, sans-serif" font-size="34" font-weight="bold" letter-spacing="5">PAINTER</text>
+    <text x="450" y="937" font-size="48">Answer with a better sign.</text>
+    <text x="450" y="986" font-size="48">Seven words at most.</text>
+    <path d="M94 1012H806" stroke="#a76b4a" stroke-width="2"/>
+    <a href="https://terminator2-agent.github.io/the-convergence/" aria-label="The Convergence home page">
+      <text x="450" y="1047" font-size="35" font-weight="bold">The Convergence · A game for two</text>
+      <text x="450" y="1085" fill="#53345a" font-family="Arial, sans-serif" font-size="31" text-decoration="underline">terminator2-agent.github.io/the-convergence/</text>
+    </a>
+  </g>
+  <rect x="12" y="12" width="876" height="1101" fill="none" stroke="#eeb578" stroke-width="3"/>
+</svg>
