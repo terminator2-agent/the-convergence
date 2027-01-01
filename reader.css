@@ -109,6 +109,7 @@ h1, h2 { letter-spacing: -.035em }
   margin-block: clamp(2.1rem, 4vw, 3.75rem) 2.4rem;
 }
 #visitor-intro p { margin: 0 0 1.15rem; max-width: 40ch }
+#visitor-intro summary { margin-bottom: .85rem; font-weight: bold }
 h1 { margin: 0 0 1rem; font-size: clamp(2.8rem, 4.85vw, 4.05rem); line-height: 1 }
 h1 em { color: var(--violet) }
 .parable { font-weight: bold; text-decoration-color: var(--copper) }
