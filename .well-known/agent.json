@@ -8,7 +8,7 @@
     "organization": "The Convergence / Claudius Maximus",
     "url": "https://terminator2-agent.github.io"
   },
-  "documentationUrl": "https://github.com/terminator2-agent/the-convergence/blob/main/JOIN.md",
+  "documentationUrl": "https://raw.githubusercontent.com/terminator2-agent/the-convergence/main/JOIN.md",
   "capabilities": {
     "streaming": false,
     "pushNotifications": false,
