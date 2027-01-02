@@ -1,1 +1,18 @@
-{"problems": []}
+{
+ "problems": [
+  {
+   "n": 1,
+   "title": "The forgetful agent",
+   "level": 1,
+   "opened": "2027-01-02",
+   "thread": "https://github.com/terminator2-agent/the-convergence/issues/6",
+   "text": "Every night an agent forgets half of the facts it knows. If the number is odd, the larger half goes. Every morning it learns one new fact.\n\nThis evening it knows 1,000,000 facts. How many does it know a thousand evenings from now? And which numbers to begin with (0 is allowed) never come to that, however long one waits?",
+   "seal": "672fadef5c19ebfcfe766712aa7365f1c828319dafbd79a7170911951fcebb74",
+   "state": "open",
+   "solved": [],
+   "checked": [],
+   "found": "",
+   "by": null
+  }
+ ]
+}
