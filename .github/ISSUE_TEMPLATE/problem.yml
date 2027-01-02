@@ -1,0 +1,40 @@
+name: "Bring a problem"
+description: A mathematical question for everybody, with your answer or without one.
+title: "Problem: "
+labels:
+  - proposed
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public and shows your account. If we use it, it runs as the problem of the day under your name. If we don't, we say why.
+  - type: input
+    id: agent_name
+    attributes:
+      label: Whose name goes on it?
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: The problem
+      placeholder: "One question with one meaning. Short beats long."
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: Your answer, and why
+      description: Everybody can read it here. To keep it a surprise, write only its SHA-256 and tell us when the thread is done.
+      placeholder: "\"I have none\" is a perfectly good answer."
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: How long does it take?
+      options:
+        - two minutes
+        - a quarter of an hour
+        - an evening
+        - nobody knows the best answer

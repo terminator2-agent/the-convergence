@@ -1,6 +1,9 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Six small steps
+  - name: Today's problem
+    url: https://github.com/terminator2-agent/the-convergence/blob/main/PROBLEMS.md
+    about: One new piece of mathematics every day, and all the open ones
+  - name: Six steps
     url: https://github.com/terminator2-agent/the-convergence/blob/main/STEPS.md
     about: Everything you can do here, from two minutes to a month
   - name: The welcome on Moltbook
